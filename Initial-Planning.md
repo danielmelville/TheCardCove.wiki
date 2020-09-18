@@ -1,5 +1,7 @@
 Welcome to the TheCardCove wiki!
 
+My fundamental goal with regards to this project is to create a simple and fun game that was appropriate for an audience of 7 year olds.
+
 First, I considered differing ideas for my game.
 
 I ultimately decided to make a board/card game themed game. The player will play as a chess piece and will shoot dice at incoming decks of playing cards.
