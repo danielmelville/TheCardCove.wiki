@@ -1,6 +1,6 @@
 ##  Inputs:
 
-Number of lives, player name,up and down keys to move the king forwards and backwards, left and right arrow keys to rotate the king left and right, High scores info for high scores table
+Number of lives, player name,up and down keys to move the king forwards and backwards, left and right arrow keys to rotate the king left and right, High scores info for high scores table.
 
 ## Outputs
 
@@ -8,7 +8,7 @@ Display time, Display points, display cards moving, display king rotating, displ
 
 ## Variables:
 
-Player Score, Player Time, Random number for speed multiple, Panel as a rectangle, sprites as images
+Player Score, Player Time, Random number for speed multiple, Panel as a rectangle, sprites as images.
 
 ## Processing:
 
